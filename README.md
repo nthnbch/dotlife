@@ -6,7 +6,7 @@ Test the application here: [dotlife.nathan.swiss](https://dotlife.nathan.swiss)
 
 ![Preview](./preview.png)
 
-**Version: 1.0.2**
+**Version: 1.1.0**
 
 ## About
 
@@ -20,6 +20,7 @@ DotLife is a minimalist visualization of human life, represented as dots. Each d
 - **Multi-language support**: Interface available in French, English, Spanish, Portuguese, and Italian
 - **Dark/Light mode**: Adapt the interface to your visual preference
 - **Responsive design**: Works on all devices, from mobile to desktop
+- **Dominium design system**: pure black and white, golden-ratio spacing, Inter + UnifrakturCook (bundled locally)
 - **No dependencies**: Lightweight application without external libraries
 
 ## Installation and Deployment
@@ -38,8 +39,8 @@ Compatibility: All modern browsers (Chrome, Firefox, Safari, Edge)
 2. Select the desired time unit (days, weeks, months, years)
 3. Adjust life expectancy if necessary (based on global statistics)
 4. Visualize your life represented by dots:
-   - Blue dots: elapsed time
-   - Red dot: today
+   - Grey dots: elapsed time
+   - Pulsing white/black dot: today
    - Skull dot: estimated end of life
 
 Your preferences (language, theme) are automatically saved in your browser.
@@ -48,7 +49,7 @@ Your preferences (language, theme) are automatically saved in your browser.
 
 DotLife is easy to customize:
 
-- Modify colors in `style.css` by adjusting the CSS variables
+- Colors, spacing, radii and type come from the [Dominium design system](https://github.com/nthnbch/dominium_design-system) tokens (`tokens.css`, `--d-*` variables); adjust them in `style.css`
 - Add new languages by completing the dictionary in `script.js`
 - Adapt the layout to your needs
 
