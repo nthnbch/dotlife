@@ -187,8 +187,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const lifeExpectancyLink = document.getElementById('life-expectancy-link');
     
     // Initialize theme
-    const storedTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', storedTheme);
+    const applyTheme = (theme) => {
+        const root = document.documentElement;
+        root.setAttribute('data-theme', theme);
+        // Classes attendues par tokens.css (Dominium)
+        root.classList.toggle('dark', theme === 'dark');
+        root.classList.toggle('light', theme === 'light');
+    };
+    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    applyTheme(localStorage.getItem('theme') || systemTheme);
     
     // Initialize language
     const storedLanguage = localStorage.getItem('language') || 'fr';
@@ -233,7 +240,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const currentTheme = document.documentElement.getAttribute('data-theme');
         const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
         
-        document.documentElement.setAttribute('data-theme', newTheme);
+        applyTheme(newTheme);
         localStorage.setItem('theme', newTheme);
     });
     
