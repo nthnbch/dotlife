@@ -4,36 +4,22 @@
 
 @font-face {
     font-family: 'Inter';
-    src: url('fonts/inter_variable.ttf') format('truetype');
+    src: url('fonts/inter-latin.woff2') format('woff2');
     font-weight: 100 900;
     font-display: swap;
 }
 @font-face {
     font-family: 'UnifrakturCook';
-    src: url('fonts/UnifrakturCook-Bold.ttf') format('truetype');
+    src: url('fonts/unifrakturcook-bold-latin.woff2') format('woff2');
     font-weight: 700;
     font-display: swap;
 }
 
-/* Le thème est piloté par [data-theme] (script.js) : mêmes valeurs que la classe .dark des tokens */
+/* Le thème est piloté par [data-theme] (script.js) : tokens.css (Dominium v2) gère clair et sombre */
 :root {
     --dot-remaining: var(--d-border);
-    --dot-lived: var(--d-muted-fg);
+    --dot-lived: var(--d-fg-muted);
     --dot-today: var(--d-fg);
-    color-scheme: light;
-}
-
-[data-theme="dark"] {
-    --d-bg: #0a0a0a;
-    --d-fg: #f5f5f5;
-    --d-card-bg: #141414;
-    --d-card-border: #2e2e2e;
-    --d-border: #2e2e2e;
-    --d-input-bg: #0a0a0a;
-    --d-input-border: #404040;
-    --d-muted-fg: #a3a3a3;
-    --d-subtle-bg: #141414;
-    color-scheme: dark;
 }
 
 .sr-only {
