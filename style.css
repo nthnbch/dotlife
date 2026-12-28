@@ -10,7 +10,7 @@
 }
 @font-face {
     font-family: 'DominiumFraktur';
-    src: url('fonts/dominiumfraktur-bold-latin.woff2') format('woff2');
+    src: url('fonts/dominiumfraktur-bold-latin.woff2?v=0') format('woff2');
     font-weight: 700;
     font-display: swap;
 }
