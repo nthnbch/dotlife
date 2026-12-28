@@ -1,0 +1,28 @@
+name: Deploy to FTP
+
+# Runs once the repository has the variable FTP_DIR (target folder, with a trailing slash)
+# and the secrets FTP_SERVER, FTP_USERNAME and FTP_PASSWORD.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: vars.FTP_DIR != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ vars.FTP_DIR }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            README.md
