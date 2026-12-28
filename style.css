@@ -9,8 +9,8 @@
     font-display: swap;
 }
 @font-face {
-    font-family: 'UnifrakturCook';
-    src: url('fonts/unifrakturcook-bold-latin.woff2') format('woff2');
+    font-family: 'DominiumFraktur';
+    src: url('fonts/dominiumfraktur-bold-latin.woff2') format('woff2');
     font-weight: 700;
     font-display: swap;
 }
@@ -141,7 +141,7 @@ header {
     display: none;
 }
 
-/* Titre de marque : seul endroit où UnifrakturCook est autorisée */
+/* Titre de marque : seul endroit où DominiumFraktur est autorisée */
 h1 {
     font-family: var(--d-font-display);
     font-size: var(--d-text-hero);

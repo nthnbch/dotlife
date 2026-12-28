@@ -20,7 +20,7 @@ DotLife is a minimalist visualization of human life, represented as dots. Each d
 - **Multi-language support**: Interface available in French, English, Spanish, Portuguese, and Italian
 - **Dark/Light mode**: Adapt the interface to your visual preference
 - **Responsive design**: Works on all devices, from mobile to desktop
-- **Dominium design system**: pure black and white, golden-ratio spacing, Inter + UnifrakturCook (bundled locally)
+- **Dominium design system**: pure black and white, golden-ratio spacing, Inter + DominiumFraktur (bundled locally)
 - **No dependencies**: Lightweight application without external libraries
 
 ## Installation and Deployment
